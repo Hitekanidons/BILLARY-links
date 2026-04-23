@@ -1,0 +1,54 @@
+/* src/components/ProductCard.css */
+.product-card {
+  background: var(--white);
+  transition: var(--transition);
+  cursor: pointer;
+}
+.product-card:hover {
+  transform: translateY(-6px);
+}
+.card-image {
+  overflow: hidden;
+  background: var(--gray-100);
+  margin-bottom: 18px;
+}
+.card-image img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.product-card:hover .card-image img {
+  transform: scale(1.03);
+}
+.card-info h4 {
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: -0.2px;
+  margin-bottom: 4px;
+}
+.category {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--gray-600);
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+.price {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 8px 0 12px;
+}
+.btn-add {
+  background: var(--black);
+  color: white;
+  width: 100%;
+  padding: 10px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: var(--transition);
+}
+.btn-add:hover {
+  background: var(--gray-800);
+}
